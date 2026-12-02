@@ -1,0 +1,1 @@
+export{t as criarLeitorPlacarV1,n as criarServicoPlacar}from"./servico-DgIzNRSJ.js";
