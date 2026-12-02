@@ -1,1 +1,0 @@
-export{t as gancharPartida,n as gancharRetomada,r as pararGravacaoAtual}from"./partida-salva-tela-BS2i4RJu.js";
