@@ -1,1 +1,0 @@
-export{t as BONUS_POR_VIDA,n as anuncioDoFim,r as copiarTexto,i as dadosDoFim,a as montarFim}from"./fim-COylNwS6.js";
