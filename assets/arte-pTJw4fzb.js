@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/arte-final-D1BPaHxA.js","assets/atlas-i0i4a_ki.js","assets/paleta-B0igoycd.js","assets/cenario-BO5f1fSy.js","assets/plano-terreno-Bk_gszQS.js","assets/tema-mapa-BVFcax3P.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-K6y4ge0I.js";var t=null;function n(){return t??=e(()=>import(`./arte-final-D1BPaHxA.js`).then(e=>e.carregarArteFinal(),()=>null),__vite__mapDeps([0,1,2,3,4,5])),t}export{n as t};
