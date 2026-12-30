@@ -1,0 +1,1 @@
+var e=[`cima`,`direita`,`baixo`,`esquerda`];function t(e){return e===`#`||e===`E`||e===`S`}var n={fronteira:.56,montanhas:.72,castelo:.72};function r(e){let t=Number(/^(?:campanha|desafio)-(\d+)$/.exec(e)?.[1]??0);return t>=9&&t<=16}export{t as i,r as n,e as r,n as t};
