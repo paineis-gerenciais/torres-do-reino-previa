@@ -1,0 +1,1 @@
+export{t as desafiosDaTela,n as estadoDoDesafio,r as leituraDoDesafio,i as mostrarDesafios,a as parametrosDoDesafio,o as pedidoDoDesafio,s as rotuloDasRegras,c as textoCurtoDaRegra,l as textoDaRegra}from"./desafios-tela-BRw_a3gL.js";
