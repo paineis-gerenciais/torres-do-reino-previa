@@ -1,0 +1,1 @@
+export{t as gancharPartida,n as gancharRetomada,r as pararGravacaoAtual}from"./partida-salva-tela-BCSCq9r9.js";

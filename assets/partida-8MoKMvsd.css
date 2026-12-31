@@ -1,0 +1,1 @@
+.cartaz-chefe{z-index:4;border:2px solid var(--dourado-claro,#f2cf6e);max-width:70%;color:var(--dourado-claro,#f2cf6e);text-align:center;pointer-events:none;background:#10160fe6;border-radius:.4rem;margin:0;padding:.4rem .9rem;font-size:1.05rem;font-weight:700;position:absolute;top:28%;left:50%;transform:translate(-50%)}.cartaz-chefe[hidden]{display:none}
