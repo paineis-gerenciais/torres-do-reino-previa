@@ -1,0 +1,1 @@
+var e=new Set,t=80,n;function r(){clearTimeout(n),n=setTimeout(()=>{for(let t of[...e])t()},t)}function i(e){return e.addEventListener?.(`contextrestored`,r),e}function a(e,t){e.addEventListener?.(`contextrestored`,()=>{setTimeout(t,240)})}function o(t){return e.add(t),()=>{e.delete(t)}}export{a as n,i as r,o as t};
