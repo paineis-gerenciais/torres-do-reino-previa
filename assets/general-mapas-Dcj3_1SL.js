@@ -1,0 +1,1 @@
+var e=Array.from({length:16},(e,t)=>`campanha-${String(t+1)}`);function t(t,n){return!e.includes(t)||!n.aberto?null:n.liberado?n.melhor===null?{tipo:`sem`}:{tipo:`vencido`,melhor:n.melhor}:{tipo:`trancado`}}function n(t,n=``){let r=e.indexOf(n);return(r<0?e:[...e.slice(r+1),...e.slice(0,r)]).find(e=>!t(e))??null}export{t as n,n as r,e as t};
