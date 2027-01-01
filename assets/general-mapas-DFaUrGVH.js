@@ -1,1 +1,0 @@
-var e=[`campanha-9`];function t(t,n){return!e.includes(t)||!n.aberto?null:n.liberado?n.melhor===null?{tipo:`sem`}:{tipo:`vencido`,melhor:n.melhor}:{tipo:`trancado`}}function n(t,n=``){return e.find(e=>e!==n&&!t(e))??null}export{t as n,n as r,e as t};
