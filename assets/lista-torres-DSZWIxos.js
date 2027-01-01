@@ -1,0 +1,1 @@
+import{t as e}from"./textos-desafios-C-77KV20.js";import{i as t,n}from"./textos-BbSwXf3u.js";function r(r){let i=r.map(e=>t(n(e)));return i.length<2?i.join(``):e(`desafios.listaFim`,{ate:i.slice(0,-1).join(`, `),ultimo:i[i.length-1]})}export{r as t};

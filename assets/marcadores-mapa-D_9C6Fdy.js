@@ -1,0 +1,1 @@
+export{i as calcularMarcadores,a as complementoDosMarcadores,o as desenharMarcadores}from"./marcadores-mapa-BVJIYA7b.js";
