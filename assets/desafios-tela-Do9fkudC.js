@@ -1,1 +1,0 @@
-export{t as desafiosDaTela,n as estadoDoDesafio,r as leituraDoDesafio,i as mostrarDesafios,a as parametrosDoDesafio,o as pedidoDoDesafio,s as resumoDasRegras,c as rotuloDasRegras,l as textoDaRegra}from"./desafios-tela-WOvqwKkF.js";
